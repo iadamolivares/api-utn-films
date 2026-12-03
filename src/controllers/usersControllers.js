@@ -4,6 +4,8 @@ import bcryptjs from "bcryptjs"
 import jwt from "jsonwebtoken"
 import { successResponse, errorResponse } from "../utils/index.js"
 import { registerSchema, loginSchema } from "../validators/userValidators.js"
+import dotenv from "dotenv"
+dotenv.config()
 
 process.loadEnvFile()
 

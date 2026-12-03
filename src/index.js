@@ -4,6 +4,8 @@ import { filmsRouter } from "./routes/filmsRouter.js"
 import { usersRouter } from "./routes/usersRouter.js"
 import { connectMongoDb } from "./config/connectMongoDb.js"
 import { authMiddleware } from "./middleware/authMiddleware.js"
+import dotenv from "dotenv"
+dotenv.config()
 
 process.loadEnvFile()
 const PORT = process.env.PORT
