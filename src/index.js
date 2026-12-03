@@ -40,3 +40,4 @@ app.listen(PORT, () => {
   connectMongoDb(URI_DB)
   console.log(`Servidor en escucha por el puerto http://localhost:${PORT}`)
 })
+
