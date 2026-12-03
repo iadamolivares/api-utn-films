@@ -2,7 +2,7 @@ import jwt from "jsonwebtoken"
 import dotenv from "dotenv"
 dotenv.config()
 
-process.loadEnvFile()
+// process.loadEnvFile()
 
 const authMiddleware = (req, res, next) => {
   try {

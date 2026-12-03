@@ -7,7 +7,7 @@ import { authMiddleware } from "./middleware/authMiddleware.js"
 import dotenv from "dotenv"
 dotenv.config()
 
-process.loadEnvFile()
+// process.loadEnvFile()
 const PORT = process.env.PORT
 const URI_DB = process.env.URI_DB
 
