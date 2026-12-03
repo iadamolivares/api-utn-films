@@ -7,7 +7,7 @@ import { registerSchema, loginSchema } from "../validators/userValidators.js"
 import dotenv from "dotenv"
 dotenv.config()
 
-process.loadEnvFile()
+// process.loadEnvFile()
 
 // ==============================
 // OBTENER USUARIOS
